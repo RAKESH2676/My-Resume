@@ -1,0 +1,23 @@
+data=[
+     {roll:101,name:"rakesh",grade:96},
+     {roll:102,name:"raj",grade:66},
+     {roll:103,name:"bhanu",grade:76},
+     {roll:104,name:"praveen",grade:86},
+     {roll:105,name:"akhil",grade:56},
+     {roll:106,name:"ramesh",grade:77},
+     {roll:107,name:"anand",grade:50},
+     {roll:108,name:"aravind",grade:68},
+     {roll:109,name:"rahul",grade:98},
+     {roll:110,name:"alex",grade:45}
+];
+x=document.getElementById('box')
+
+for(i=0;i<data.length;i++)
+    {
+    x.innerHTML+=`<tr>
+    <td>${data[i].roll}</td>
+    <td>${data[i].name}</td>
+    <td>${data[i].grade}</td>
+    <td>%</td>
+    </tr>`
+}

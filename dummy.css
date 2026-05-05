@@ -1,0 +1,79 @@
+p{
+    color:red;
+    background :whitesmoke;
+}
+h1{
+    color :green;
+    background-color: aqua;
+}
+.box3{
+    color:palevioletred;
+    padding: 5px 10px 15px 20px;
+    margin: 20px 30px 40px
+}
+.box2{
+    color:orange;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+.box3{
+    font-size: 40px;
+    border-width: 2px;
+    border-color: green;
+    border-style: solid;
+}
+.box1{
+border: 2px dashed green;
+}
+.box3{
+    border: 20px dotted orange;
+}
+.box{
+    color: black;
+    margin-top: 18px
+}
+.box{
+    position: relative;
+    top: 20px;
+    left: 5px;
+}
+div{
+    border: 20px solid red;
+    padding: 40px;
+}
+div{
+    position: relative;
+    padding: 40px;
+    margin: 40px;
+
+}
+.box{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+}
+.box{
+    position: sticky;
+    top: 0px;
+}
+.box{
+    height: 30px;
+    border: 2px solid red;
+    position: sticky;
+}
+.box2{
+    height: 50px;
+    border: 2px solid red;
+}
+*{
+    box-sizing: border-box;
+}
+.main{
+    border: 2px solid brown;
+    height: 95vh ;
+    width: 429;
+}
+.box1{
+    border: 2px solid green;
+    height: 10%;
+    width: 80%;
+}
